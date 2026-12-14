@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Kopfhörer X200 (Demo)",
+    "datei": "demo_shop/kopfhoerer.html",
+    "selector": "#preis",
+    "zielpreis": 79.99,
+    "min_rabatt_prozent": 5
+  },
+  {
+    "name": "Notebook Pro 14 (Demo)",
+    "datei": "demo_shop/laptop.html",
+    "selector": ".price",
+    "zielpreis": 1099,
+    "min_rabatt_prozent": 3
+  }
+]
