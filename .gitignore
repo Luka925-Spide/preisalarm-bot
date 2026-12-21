@@ -2,3 +2,12 @@ __pycache__/
 .pytest_cache/
 verlauf.json
 alarme.log
+
+# Lokale Python-Umgebungen
+.venv/
+venv/
+
+# Lokale Konfiguration
+.env
+.env.*
+!.env.example
